@@ -10,7 +10,7 @@ This project provides BIOS firmware for the ASUS B85-PLUS-R2 motherboard to supp
 
 ### 中文说明
 
-1. 安装 `tools/ASUS_AI_Suite_3_V3.01.10_WIN10_WIN11_64-bit.zip`，解压并安装 AI Suite 3。
+1. 下载并安装安装 `ASUS AI Suite 3` https://www.asus.com.cn/supportonly/b85-plus%20r2.0/helpdesk。
 2. 打开 AI Suite 3，运行 EZ Update 工具。
 3. 先选择并刷入 `bios/B85-PLUS-R2-ASUS-0501.CAP`（旧版本 BIOS），完成降级。
 4. 刷入新版本 BIOS 前，先点击“导入”选择 `bios/B85-PLUS-R2-ASUS-0504.CAP`，但**不要立即点击刷写**。
@@ -20,7 +20,7 @@ This project provides BIOS firmware for the ASUS B85-PLUS-R2 motherboard to supp
 
 ### English Instructions
 
-1. Install `tools/ASUS_AI_Suite_3_V3.01.10_WIN10_WIN11_64-bit.zip` (extract and install AI Suite 3).
+1. Download and install `ASUS AI Suite 3` https://www.asus.com/supportonly/b85-plus%20r2.0/helpdesk_download.
 2. Open AI Suite 3 and run the EZ Update tool.
 3. First, select and flash `bios/B85-PLUS-R2-ASUS-0501.CAP` (old BIOS version) to downgrade.
 4. Before flashing the new BIOS, click "Import" and select `bios/B85-PLUS-R2-ASUS-0504.CAP`, but **do not click flash yet**.
